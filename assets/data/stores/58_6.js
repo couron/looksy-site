@@ -1,0 +1,1 @@
+window.looksyStoreTile("58_6", [["H&M","H&M",58.14513,7.99613,"Sandens Senter","Tollbodgata 14","Kristiansand","Mo-Fr 09:00-20:00; Sa 10:00-18:00"],["H&M","H&M",58.02895,7.46085,"ALTI Mandal","Skarvøyveien 55","Mandal","Mo-Fr 10:00-20:00; Sa 10:00-18:00"],["Jack & Jones","Kristiansand - Markensgate",58.14496,7.99382,"","Markensgate 19","Kristiansand",""]]);

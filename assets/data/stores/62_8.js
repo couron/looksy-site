@@ -1,0 +1,1 @@
+window.looksyStoreTile("62_8", [["H&M","H&M",63.29754,9.84477,"Amfi Orkanger","Orkdalsveien 113","Orkanger","Mo-Fr 09:00-20:00; Sa 09:00-18:00"],["Jack & Jones","Orkanger - AMFI",63.29759,9.84403,"Amfi Orkanger","Orkdalsveien 113","Orkanger",""]]);

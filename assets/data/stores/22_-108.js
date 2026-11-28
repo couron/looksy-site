@@ -1,0 +1,1 @@
+window.looksyStoreTile("22_-108", [["H&M","H&M",23.27844,-106.44848,"Galerias Mazatlan","Galerias Mazatlan, Avenida del Delfin 64, Fracc La Marina","Mazatlan","Mo-Th 11:00-21:00; Fr-Su 11:00-21:30"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("0_110", [["H&M","H&M",1.53618,110.35804,"The Spring","Persiaran Spring, G27 - R5A, The Spring Kuching","Kuching","Mo-Su 10:00-22:00"],["H&M","H&M",1.55834,110.34422,"Plaza Merdeka","88, Pearl Street, G-24 TO G-30, L1-37 TO L1-46, Plaza Merdeka S. C.","Kuching","Mo-Su 10:00-22:00"]]);

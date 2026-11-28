@@ -1,0 +1,1 @@
+window.looksyStoreTile("-4_122", [["H&M","H&M",-3.99351,122.54671,"The Park Kendari, JL. Brigjenc Djoenoes Bende, Kadia","The Park Kendari, JL. Brigjenc Djoenoes Bende, Kadia, Kendari, Sulawesi Tenggara","Southeast, Sulawesi","Mo-Su 10:00-22:00"]]);

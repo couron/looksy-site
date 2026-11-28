@@ -1,0 +1,1 @@
+window.looksyStoreTile("40_-92", [["H&M","H&M",41.69113,-91.60323,"","1451 Coral Ridge Avenue","Coralville","Mo-Th 11:00-19:00; Fr-Sa 11:00-20:00; Su 11:00-18:00"],["H&M","H&M",41.56376,-90.57462,"NorthPark Mall","320 West Kimberly Road, Suite 0016","Daveport","Mo-Sa 10:00-20:00; Su 12:00-18:00"]]);

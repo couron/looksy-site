@@ -1,0 +1,1 @@
+window.looksyStoreTile("34_126", [["Zara","Zara",35.1492,126.91504,"Chungjangro","94, Chungjang-Ro, Dong-Gu","Gwangju","Mo-Su 11:00-21:30"],["H&M","H&M",34.96362,127.56523,"LF square terrace mall","Deokrye-ri 466, Gwangyang-eup, Gwangyang-si, Jeollanam-do","Gwangyang","Mo-Su 11:00-21:00"]]);

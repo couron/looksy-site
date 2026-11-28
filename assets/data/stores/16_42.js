@@ -1,0 +1,1 @@
+window.looksyStoreTile("16_42", [["H&M","H&M",16.90228,42.55365,"Rashid Mall Jizan","Rashid Mall Jizan, Jizan, KSA","Jizan","Mo-Th 09:30-23:00; Fr 16:30-23:00; Sa-Su 09:30-23:00"],["Stradivarius","Stradivarius",16.90769,42.54686,"Kadi Mall","Corniche Road","Jizan","Mo-Th 09:00-23:00; Fr 09:00-23:30; Sa 14:00-23:30; Su 09:00-23:30"]]);

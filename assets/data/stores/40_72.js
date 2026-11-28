@@ -1,0 +1,1 @@
+window.looksyStoreTile("40_72", [["Sinsay","Sinsay",40.75203,72.36314,"Navruz Mall","Mashrab 64","Andijon","Mo-Su 10:00-21:00"],["Sinsay","Sinsay",40.7863,72.34887,"Uzbegim","Cho‘lpon shoh ko‘chasi","Andijon","Mo-Su 10:00-21:00"]]);

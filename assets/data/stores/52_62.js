@@ -1,0 +1,1 @@
+window.looksyStoreTile("52_62", [["Sinsay","Sinsay",53.23762,63.61476,"Трц\"Kostanay Plaza\"","улица Гагарина 193","Qostanaı","Mo-Su 10:00-22:00"],["Sinsay","Sinsay",52.96875,63.0911,"Market","Павла Корчагина 117/2","Рудный","Mo-Su 10:00-21:00"],["New Yorker","NEW YORKER | Kostanay Plaza",53.23719,63.61472,"Трц\"Kostanay Plaza\"","Gagarina 193","Kostanay","Mo-Su 10:00-22:00"]]);

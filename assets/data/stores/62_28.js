@@ -1,0 +1,1 @@
+window.looksyStoreTile("62_28", [["H&M","H&M",62.60173,29.7621,"Kauppakeskus Iso Myy","Kauppakatu 24","Joensuu","Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 12:00-16:00"],["Jack & Jones","Joensuu",62.60244,29.76418,"","Niskakatu 5","Joensuu",""]]);

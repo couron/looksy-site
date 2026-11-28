@@ -1,0 +1,1 @@
+window.looksyStoreTile("30_114", [["H&M","H&M",30.61516,114.26949,"Wanda Lingjiao Lake Mall","No.5 Tangjiadun Rd","Wuhan","Mo-Su 10:00-22:00"],["H&M","H&M",30.61867,114.15823,"Wuhan Inter IKEA Shopping Center","No.1, Gongnong Rd","Wuhan","Mo-Su 10:00-22:00"],["H&M","H&M",30.61,114.26,"Mall City","Unit B103-B202, 1F, No.6 longyang Avenue","Wuhan",""]]);

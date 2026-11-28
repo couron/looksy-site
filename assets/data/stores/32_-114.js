@@ -1,0 +1,1 @@
+window.looksyStoreTile("32_-114", [["H&M","H&M",33.53577,-112.26746,"Tanger Outlets - Westgate","6800 N. 95th Avenue","Glendale","Mo-Sa 10:00-21:00; Su 10:00-19:00"],["H&M","H&M",33.6419,-112.2244,"Arrowhead Towne Towne Center","7700 West Arrowhead Towne Center","Glendale","Mo-Sa 10:00-21:00; Su 11:00-18:00"]]);

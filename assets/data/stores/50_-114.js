@@ -1,0 +1,1 @@
+window.looksyStoreTile("50_-114", [["H&M","H&M",51.20327,-113.9944,"CrossIron Mills","261055 CrossIron Blvd","Rockyview","Mo-Sa 10:00-21:00; Su 11:00-18:00"],["Jack & Jones","Rocky View - Crossiron Mills",51.2018,-113.99435,"","261055 Crossiron Blvd #629","Rocky View",""]]);

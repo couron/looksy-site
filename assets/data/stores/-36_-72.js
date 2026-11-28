@@ -1,0 +1,1 @@
+window.looksyStoreTile("-36_-72", [["H&M","H&M",-34.99022,-71.2449,"Mall Center Curicó","Bernardo O'Higgins 201, Curico","Curico","Mo-Th 10:00-20:30; Fr-Sa 10:00-21:00; Su 10:00-20:30"],["H&M","H&M",-35.43107,-71.63111,"Mall Plaza Maule","Av Circunvalación Oriente 1055","Talca","Mo-Th 10:00-20:00; Fr-Sa 10:00-20:30; Su 11:00-20:00"]]);

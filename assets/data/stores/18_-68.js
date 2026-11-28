@@ -1,0 +1,1 @@
+window.looksyStoreTile("18_-68", [["H&M","H&M",18.41239,-66.0254,"The Mall of San Juan","The Mall of San Juan, 1000 Mall of San Juan Boulevard","San Juan","Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 11:00-19:00"],["H&M","H&M",18.40589,-66.16296,"Plaza del Sol","Plaza del Sol, 725 West Main Avenue","Bayamón","Mo-Sa 09:00-21:00; Su 11:00-19:00"]]);

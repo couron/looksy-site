@@ -1,0 +1,1 @@
+window.looksyStoreTile("-8_-80", [["H&M","H&M",-7.1492,-78.50993,"El Quinde Cajamarca","Sor Manuela Gil 571","Cajamarca","Mo-Su 11:00-22:00"],["H&M","H&M",-6.76228,-79.86123,"Mall Aventura Chiclayo","Panamericana Norte 37","Chiclayo","Mo-Su 10:00-22:00"]]);

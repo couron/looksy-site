@@ -1,0 +1,1 @@
+window.looksyStoreTile("22_76", [["H&M","H&M",23.16431,77.46875,"Capital Mall","Hoshangabad Rd, Misrod","Bhopal","Mo 11:00-22:00; Tu-Sa 11:00-21:30; Su 11:00-22:00"],["H&M","H&M",23.21998,77.43952,", Bansal Plaza","Bansal Plaza, Ishwar Nagar","Bhopal","Mo-Su 11:00-22:00"]]);

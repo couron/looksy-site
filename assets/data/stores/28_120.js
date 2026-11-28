@@ -1,0 +1,1 @@
+window.looksyStoreTile("28_120", [["H&M","H&M",29.30676,120.07514,"Glory Mall Yiwu","No.6 Futian Road 1st floor","Yiwu","Mo-Su 10:00-22:00"],["H&M","H&M",29.9858,120.58125,"Intime City","Unit 001 of 1F&Unit 012-2 of 2F, No.777 South Jiefang Road","Shaoxing","Mo-Th 10:00-22:00; Fr-Sa 10:00-22:30; Su 10:00-22:00"]]);

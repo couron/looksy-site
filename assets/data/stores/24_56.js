@@ -1,0 +1,1 @@
+window.looksyStoreTile("24_56", [["H&M","H&M",25.12555,56.30146,"Fujairah City Center","Fujairah City Center, New Al Najaimat rd.","Fujairah","Mo-We 10:00-23:00; Th-Fr 10:00-24:00; Sa-Su 10:00-23:00"]]);

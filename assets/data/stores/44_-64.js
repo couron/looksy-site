@@ -1,0 +1,1 @@
+window.looksyStoreTile("44_-64", [["H&M","H&M",44.64925,-63.61813,"Halifax Shopping Centre","7001 Mumford Road Unit# 0235","Halifax","Mo-Sa 09:30-21:00; Su 12:00-17:00"],["H&M","H&M",44.68647,-63.56205,"Mic Mac Mall","21 Mic Mac Boulevard Unit #231A","Dartmouth","Mo-Sa 09:30-21:00; Su 12:00-17:00"]]);

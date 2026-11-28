@@ -1,0 +1,1 @@
+window.looksyStoreTile("10_-86", [["H&M","H&M",10.00504,-84.2111,"Centro Comercial City Mall Alajuela","Centro Comercial City Mall, Alajuela Centro, Alajuela","Alajuela","Mo-Sa 10:00-21:00; Su 10:00-20:00"]]);

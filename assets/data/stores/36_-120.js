@@ -1,0 +1,1 @@
+window.looksyStoreTile("36_-120", [["H&M","H&M",36.84881,-119.78874,"The Shoppes at River Park","110 El Camino","Fresno","Mo-Sa 10:00-21:00; Su 11:00-19:00"],["H&M","H&M",36.1162,-119.68156,"Fashion Fair","559 E Shaw Avenue","Fresno","Mo-Sa 10:00-20:00; Su 11:00-19:00"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("0_104", [["H&M","H&M",1.13488,104.00722,"Grand Batam Mall, JI Pembangunan, Kawasan Mall Batam Penuin,","Grand Batam Mall, JI Pembangunan, Kawasan Mall Batam Penuin, Batu Selicin, Lubuk Baja, Kepeluauan Riau","Batam","Mo-Su 10:00-22:00"]]);

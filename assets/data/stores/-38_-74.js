@@ -1,0 +1,1 @@
+window.looksyStoreTile("-38_-74", [["H&M","H&M",-36.79222,-73.0667,"Mall Plaza El Trébol","Avenida Jorge Alessandri 3177, L1, Talcahuano, Concepción, Avenida Jorge Alessandri 3177, L1, Talcahuano, Concepción","Concepción","Mo-Th 10:00-20:30; Fr-Sa 10:00-21:00; Su 11:00-20:00"]]);

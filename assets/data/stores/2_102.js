@@ -1,0 +1,1 @@
+window.looksyStoreTile("2_102", [["H&M","H&M",2.1901,102.25246,"Hatten Square","Jalan Merdeka, Bandar Hilir, No. G-008, Hatten Square","Melaka","Mo-Su 10:00-22:00"],["H&M","H&M",2.04043,103.32051,"Kluang Mall","Jalan Rambutan, Bandar Kluang, Lot G-18 & G-20A Kluang Mall","Kluang, Johor","Mo-Su 10:00-22:00"]]);

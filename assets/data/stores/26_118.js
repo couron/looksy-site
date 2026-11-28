@@ -1,0 +1,1 @@
+window.looksyStoreTile("26_118", [["H&M","H&M",26.03676,119.27645,"Cangshan Wanda Plaza","Unit 1-73, Building 3, No.276 Pushang Avenue","Fuzhou","Mo-Th 10:00-22:00; Fr-Sa 10:00-22:30; Su 10:00-22:00"]]);

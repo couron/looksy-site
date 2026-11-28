@@ -1,0 +1,1 @@
+window.looksyStoreTile("12_-90", [["H&M","H&M",13.67926,-89.24763,"Multiplaza El Salvador","Carretera Panamerica. Antiguo Cuscatlan, Ground Floor, Local Ancla H&M, Multiplaza Mall","San Salvador","Mo-Sa 10:00-20:00; Su 10:00-19:00"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("68_14", [["H&M","H&M",68.69413,15.41623,"Sortland Storsenter","Strandgata 24","Sortland","Mo-Fr 10:00-19:00; Sa 10:00-16:00"],["Jack & Jones","Sortland",68.69619,15.41814,"","Strandgata 26","Sortland",""],["Jack & Jones","Svolvær - Alti Svolvær",68.23333,14.55832,"","Lofotgata 33","Svolvær",""]]);

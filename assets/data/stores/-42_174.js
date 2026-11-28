@@ -1,0 +1,1 @@
+window.looksyStoreTile("-42_174", [["H&M","H&M",-41.20916,174.90806,"Queensgate","Corner of Queens Drive & Bunny Street","Wellington","Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 10:00-17:30"]]);

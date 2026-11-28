@@ -1,0 +1,1 @@
+window.looksyStoreTile("22_88", [["Zara","Zara",22.50173,88.36163,"South City Mall","Prince Anwar Shah Road, 375","Kolkata","Mo-Tu 11:00-22:00; We 05:00-22:00; Th-Su 11:00-22:00"],["H&M","H&M",22.54481,88.35535,"Woodburn Central Mall","Elgin Road, Behind Forum Mall","Kolkata","Mo-Su 11:00-21:30"]]);

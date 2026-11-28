@@ -1,0 +1,1 @@
+window.looksyStoreTile("52_44", [["New Yorker","NEW YORKER | Shopping Center Kollazh",53.2206,44.95173,"","Prospekt Stroiteley","Penza","Mo-Su 10:00-22:00"],["New Yorker","NEW YORKER | Shopping Center Passage",53.19709,45.0192,"","ул. Московская","Penza","Mo-Su 09:00-21:00"]]);

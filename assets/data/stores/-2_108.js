@@ -1,0 +1,1 @@
+window.looksyStoreTile("-2_108", [["H&M","H&M",-0.07873,109.35592,"Gaia Bumiraya","Jl. Arteri Supadio, Sungai Raya, Kec. Sungai Raya, Kabupaten Kubu Raya Kalimantan Barat 78121","Pontianak","Mo-Su 10:00-22:00"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("68_22", [["H&M","H&M",69.96527,23.27218,"Amfi Alta","Markedsgata 21-25","Alta","Mo-Fr 10:00-20:00; Sa 10:00-18:00"],["Jack & Jones","Alta - AMFI",69.9686,23.27607,"","Markedsgata 25","Alta",""]]);

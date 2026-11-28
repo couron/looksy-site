@@ -1,0 +1,1 @@
+window.looksyStoreTile("56_-6", [["H&M","H&M",57.47967,-4.22189,"","Unit D, Eastgate Shopping Centre","Inverness","Mo-Sa 09:00-17:30; Su 11:00-17:00"],["Primark","Primark",57.47737,-4.22615,"","16 - 18 Bridge Street","Inverness","Mo-Sa 08:30-18:00; Su 10:00-17:00"]]);

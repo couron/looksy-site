@@ -1,0 +1,1 @@
+window.looksyStoreTile("-30_32", [["H&M","H&M",-28.75275,32.05124,"Boardwalk Mall","Shop L17, Central, Cnr Krugerrand & Mark Strauss Rds, Richards Bay","Richards Bay","Mo-Th 09:00-18:00; Fr 09:00-19:00; Sa 09:00-17:30; Su 09:00-16:00"]]);

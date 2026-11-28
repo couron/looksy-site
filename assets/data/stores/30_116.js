@@ -1,0 +1,1 @@
+window.looksyStoreTile("30_116", [["H&M","H&M",31.85443,117.25249,"Cosmo City","Unit 08, 1F, No.189 West Changjiang Road","Hefei","Mo-Su 10:00-22:00"],["H&M","H&M",31.83768,117.2305,"Mixc","No.111, Qianshan Road","Hefei","Mo-Su 10:00-22:00"]]);

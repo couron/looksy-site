@@ -1,0 +1,1 @@
+window.looksyStoreTile("26_80", [["H&M","H&M",26.78787,80.91172,"Emerald Mall","plot CP/138, Power House Chauraha, Sector D-1, Ashiyana, Kanpur Road Scheme","Lucknow","Mo-Su 11:00-22:00"],["H&M","H&M",26.80891,81.01271,"Phoenix Palassio Mall","Amar Shaheed Path Sector 7- Gomti Nagar Extension","Lucknow","Mo-Su 11:00-22:00"]]);

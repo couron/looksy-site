@@ -1,0 +1,1 @@
+window.looksyStoreTile("6_-74", [["H&M","H&M",7.9201,-72.47965,"Jardin Plaza Cúcuta","Anillo vial oriental #13-70","Cucuta","Mo-Sa 10:00-21:00; Su 11:00-20:00"],["H&M","H&M",7.0996,-73.10709,"Parque Caracolí","H&M Parque Caracolí, Cra. 27 # 29-145 Cañaveral entrada autopista, Floridablanca","Bucaramanga","Mo-Sa 10:00-21:00; Su 10:00-20:00"]]);

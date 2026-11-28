@@ -1,0 +1,1 @@
+window.looksyStoreTile("32_-84", [["H&M","H&M",33.46444,-82.07974,"Augusta Mall","3450 Wrightsboro Road","Augusta","Mo-Th 11:00-19:00; Fr-Sa 11:00-20:00; Su 12:00-18:00"],["H&M","H&M",32.92723,-83.71595,"The Shoppes at River Crossing","5080 Riverside Drive, Suite 214","Macon","Mo-Th 11:00-19:00; Fr-Sa 10:00-20:00; Su 12:00-18:00"]]);

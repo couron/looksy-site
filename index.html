@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>looksy — create the wardrobe you've always dreamed of</title>
+  <meta name="description" content="looksy is a fashion-tailored AI stylist: share a muse, swipe through outfits built from real high-street pieces, learn what truly pairs, and find the stores near you.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&family=Noto+Sans+Math&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#edit">Skip to the Edit</a>
+
+  <header class="top">
+    <a class="wordmark" href="#" aria-label="looksy — home">𝓁𝑜𝑜𝓀𝓈𝓎</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#muse">The Muse</a>
+      <a href="#edit">The Edit</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#wardrobe">Wardrobe <span class="count" id="wardrobeCount">0</span></a>
+      <a href="#boutiques">Stores</a>
+      <a href="#sources">Sources</a>
+    </nav>
+    <button class="btn btn-jams" id="openJams" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+      My jams
+    </button>
+    <button class="btn btn-account" id="openAccount" type="button" aria-label="Sign in">
+      <span class="avatar" id="accountAvatar" aria-hidden="true"></span><span id="accountLabel">Sign in</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Your personal atelier · first demo</p>
+        <h1>Create the wardrobe <em>you've always</em> dreamed of.</h1>
+        <p class="lead">Share a muse and swipe through outfits built from real pieces sold by high-street brands. See which pieces truly earn their keep, then find the stores and malls that carry them near you.</p>
+        <div class="hero-cta">
+          <a class="btn btn-sky" href="#muse">Begin with a muse</a>
+          <a class="btn btn-ghost" href="#edit">Open the Edit</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong id="factPieces">—</strong> real pieces in the catalogue</li>
+          <li><strong id="factBrands">—</strong> brand websites they come from</li>
+          <li><strong id="factStores">—</strong> <span id="factStoresLabel">stores we look for near you</span></li>
+        </ul>
+        <p class="facts-note"><span id="factUpdated"></span> <a href="#sources">How looksy sources everything →</a></p>
+      </div>
+      <div class="hero-art" id="heroArt" aria-label="A rotating outfit suggestion">
+        <div class="ring"></div>
+        <div class="stage" id="heroStage"></div>
+        <p class="script">dream it</p>
+        <p class="hero-look" id="heroLook" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="ritual" aria-label="How looksy works">
+      <ol>
+        <li><span class="num">i.</span><h3>Muse</h3><p>Drop a reference: a photo, a mood, a few words.</p></li>
+        <li><span class="num">ii.</span><h3>Edit</h3><p>Keep or pass. Every swipe teaches looksy your taste.</p></li>
+        <li><span class="num">iii.</span><h3>Atelier</h3><p>Compose your own looks and see what truly pairs.</p></li>
+        <li><span class="num">iv.</span><h3>Stores</h3><p>Find the brand stores and malls near you, with the route mapped.</p></li>
+      </ol>
+    </section>
+
+    <!-- Muse -->
+    <section class="section band" id="muse">
+      <div class="section-head">
+        <p class="eyebrow">Chapter i</p>
+        <h2>The <em>Muse</em></h2>
+        <p class="sub">Show looksy what you're dreaming of. It reads the palette and the mood, then conjures outfits from the catalogue.</p>
+      </div>
+      <div class="muse-grid">
+        <div class="drop" id="drop">
+          <input type="file" id="museFile" accept="image/*" hidden>
+          <div class="drop-empty" id="dropEmpty">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="3"/><circle cx="17" cy="20" r="3.5"/><path d="M8 34l10-9 7 6 6-5 9 8"/></svg>
+            <strong>Choose your reference</strong>
+            <span>Drop a photo here, upload one of your own, or pick a real street-style look from the lookbook.</span>
+            <div class="drop-actions">
+              <button class="btn btn-sky" id="uploadMuse" type="button">Upload a photo</button>
+              <button class="btn btn-ghost" id="openLookbook" type="button">Browse the lookbook</button>
+            </div>
+          </div>
+          <figure class="muse-figure" id="museFigure" hidden>
+            <img id="musePreview" alt="Your reference image">
+            <figcaption id="museCredit"></figcaption>
+            <div class="muse-figure-actions">
+              <button class="btn btn-ghost small" id="changeMuse" type="button">Change</button>
+              <button class="btn btn-ghost small" id="moreLikeThis" type="button" hidden>More like this</button>
+            </div>
+          </figure>
+        </div>
+        <div class="muse-side">
+          <label class="field">
+            <span>Describe the mood</span>
+            <textarea id="museText" rows="3" placeholder="e.g. black bomber, baggy denim, a night out downtown…"></textarea>
+          </label>
+          <div class="field">
+            <span>Or borrow a muse</span>
+            <div class="chips" id="musePresets"></div>
+          </div>
+          <div class="muse-read" id="museRead" hidden>
+            <span class="label">looksy reads</span>
+            <div class="palette" id="musePalette"></div>
+            <div class="chips small" id="museStyles"></div>
+          </div>
+          <div class="muse-actions">
+            <button class="btn btn-sky" id="conjure" type="button">Conjure looks</button>
+            <button class="btn btn-link" id="clearMuse" type="button">Clear muse</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Edit (swipe) -->
+    <section class="section" id="edit">
+      <div class="section-head">
+        <p class="eyebrow">Chapter ii</p>
+        <h2>The <em>Edit</em></h2>
+        <p class="sub">Swipe right to keep a look, left to pass. Drag the card, use the buttons, or your arrow keys. Tap any piece to see where it comes from.</p>
+      </div>
+      <div class="edit-grid">
+        <div class="deck-wrap">
+          <div class="deck" id="deck" aria-live="polite"></div>
+          <div class="deck-controls">
+            <button class="round pass" id="passBtn" type="button" aria-label="Pass on this look">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+            <button class="round info" id="buyBtn" type="button" aria-label="Find stores for this look">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            </button>
+            <button class="round keep" id="keepBtn" type="button" aria-label="Keep this look">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></svg>
+            </button>
+          </div>
+        </div>
+        <aside class="taste card-soft">
+          <h3>What looksy is learning</h3>
+          <p class="muted small" id="tasteIntro">Start swiping. Your taste profile will bloom here.</p>
+          <div class="taste-block"><span class="label">Drawn to</span><div class="chips small" id="tasteLoves"></div></div>
+          <div class="taste-block"><span class="label">Less so</span><div class="chips small" id="tasteAvoids"></div></div>
+          <dl class="tally">
+            <div><dt>Kept</dt><dd id="keptCount">0</dd></div>
+            <div><dt>Passed</dt><dd id="passedCount">0</dd></div>
+            <div><dt>Taste accuracy</dt><dd id="accuracy">—</dd></div>
+          </dl>
+          <button class="btn btn-link small" id="resetTaste" type="button">Forget my taste</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Atelier -->
+    <section class="section band" id="atelier">
+      <div class="section-head">
+        <p class="eyebrow">Chapter iii</p>
+        <h2>The <em>Atelier</em></h2>
+        <p class="sub">Compose a look piece by piece from the real catalogue. Every piece carries two marks: <span class="mark-inline vers" aria-hidden="true"></span> <strong>versatility</strong>, how many pieces it pairs with, and <span class="mark-inline leaf" aria-hidden="true"></span> <strong>sustainability</strong>. Tap <span class="i-inline">i</span> for the story behind each score.</p>
+      </div>
+      <div class="atelier-grid">
+        <div>
+          <div class="toolbar">
+            <div class="tabs" id="catTabs" role="tablist"></div>
+            <div class="toolbar-right">
+              <input class="search" id="search" type="search" placeholder="Search pieces, brands, colours" aria-label="Search the catalogue">
+              <select id="sort" aria-label="Sort pieces">
+                <option value="vers">Most versatile</option>
+                <option value="eco">Most sustainable</option>
+                <option value="price">Price, low to high</option>
+                <option value="deals">Best deals</option>
+                <option value="match">Best for my look</option>
+              </select>
+            </div>
+          </div>
+          <label class="near-toggle"><input type="checkbox" id="nearOnly"> <span id="nearLabel">Only what I can buy near me</span></label>
+          <p class="muted small" id="catalogueNote"></p>
+          <div class="catalogue" id="catalogue"></div>
+        </div>
+        <aside class="builder card-soft" id="builder">
+          <div class="builder-head">
+            <h3 id="builderName">Your look</h3>
+            <span class="pill" id="builderVerdict">Empty canvas</span>
+          </div>
+          <div class="slots" id="slots"></div>
+          <div class="meters" id="builderMeters"></div>
+          <p class="advice" id="builderAdvice">Add a few pieces and looksy will tell you how they get along.</p>
+          <div class="builder-actions">
+            <button class="btn btn-sky" id="saveLook" type="button" disabled>Save to wardrobe</button>
+            <button class="btn btn-ghost" id="buyLook" type="button" disabled>Find it nearby</button>
+            <button class="btn btn-link" id="clearLook" type="button">Clear</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Wardrobe -->
+    <section class="section" id="wardrobe">
+      <div class="section-head">
+        <p class="eyebrow">Chapter iv</p>
+        <h2>Your <em>Wardrobe</em></h2>
+        <p class="sub">Every look you kept or composed lives here, ready to be found in a store.</p>
+      </div>
+      <div class="wardrobe" id="wardrobeList"></div>
+    </section>
+
+    <!-- Stores -->
+    <section class="section band" id="boutiques">
+      <div class="section-head">
+        <p class="eyebrow">Chapter v</p>
+        <h2>The <em>Stores</em></h2>
+        <p class="sub">Tell looksy where you're shopping from and it picks the best places to go: the mall with the most of your brands, the store with the most choice, and the closest one.</p>
+      </div>
+
+      <!-- Step 1: where are you? -->
+      <div class="where" id="whereStep">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div class="where-body">
+          <h3>Where are you shopping from?</h3>
+          <div class="where-actions">
+            <form class="address" id="addressForm" role="search" autocomplete="off">
+              <input class="search" id="address" type="search" placeholder="City or address, e.g. Riga" aria-label="Your city or address">
+              <button class="btn btn-ghost" type="submit">Find stores</button>
+              <ul class="suggestions" id="suggestions" hidden></ul>
+            </form>
+            <span class="or">or</span>
+            <button class="btn btn-sky" id="locate" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+              Use my location
+            </button>
+          </div>
+          <p class="privacy">🔒 Your location stays on this device. It's never synced, shared or sold, and you can forget it any time.</p>
+        </div>
+      </div>
+
+      <!-- Step 2: recommendations, then everything -->
+      <div class="store-results" id="storeResults" hidden>
+        <div class="near-bar">
+          <p class="geo-status" id="geoStatus"></p>
+          <button class="btn btn-link small" id="changePlace" type="button">Change place</button>
+        </div>
+        <div class="picks" id="storePicks"></div>
+        <div class="shopping-for" id="shoppingFor"></div>
+        <div class="boutique-grid">
+          <div class="map-frame">
+            <iframe id="map" title="Map of the selected store" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div>
+            <div class="list-head"><h3>All stores</h3><div class="chips small" id="brandFilter"></div></div>
+            <ul class="stores" id="stores"></ul>
+            <div class="indies" id="indies"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources -->
+    <section class="section" id="sources">
+      <div class="section-head">
+        <p class="eyebrow">Transparency</p>
+        <h2>Where looksy <em>looks</em></h2>
+        <p class="sub">Every piece comes from a brand's official website. Every store comes from OpenStreetMap. Here is exactly what the system works with.</p>
+      </div>
+      <div class="sources-grid">
+        <div class="card-soft">
+          <h3>The catalogue</h3>
+          <p class="muted small" id="catalogueMeta"></p>
+          <ul class="source-list" id="sourceBrands"></ul>
+        </div>
+        <div class="card-soft">
+          <h3>Stores &amp; malls</h3>
+          <p class="muted small">Store locations, opening details and mall names come live from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> via <a href="https://photon.komoot.io" target="_blank" rel="noopener">Photon</a> and <a href="https://overpass-api.de" target="_blank" rel="noopener">Overpass</a>, searched around the address you choose. Directions open in Google Maps.</p>
+          <span class="label">Chains looksy searches for</span>
+          <div class="chips small" id="sourceChains"></div>
+          <p class="muted small">Brands marked <em>stores only</em> appear on the map, but their pieces aren't in the catalogue yet: their websites don't allow automated access, so they will be added through an official product feed.</p>
+        </div>
+        <div class="card-soft">
+          <h3>The sustainability marker</h3>
+          <div class="eco-legend" id="ecoLegend"></div>
+          <p class="muted small">An estimate built from each piece's listed fibre composition: recycled, organic and low-impact fibres score higher, while virgin synthetics score lower. Brand eco labels add a small bonus. It isn't a certification. It's a nudge towards greener choices.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wordmark small" aria-hidden="true">𝓁𝑜𝑜𝓀𝓈𝓎</div>
+    <p>Create the wardrobe you've always dreamed of.</p>
+    <p class="muted small">First demo · Product names, images and prices belong to their brands and link to the official product pages. Prices were captured on the date shown and may have changed. Map data © OpenStreetMap contributors. Your taste and preferences are stored only in this browser.</p>
+  </footer>
+
+  <!-- My jams -->
+  <dialog class="sheet" id="jams" aria-labelledby="jamsTitle">
+    <form method="dialog" id="jamsForm">
+      <header class="sheet-head">
+        <div>
+          <p class="eyebrow">Preferences</p>
+          <h2 id="jamsTitle">My <em>jams</em></h2>
+        </div>
+        <button class="close" value="cancel" aria-label="Close">×</button>
+      </header>
+      <div class="sheet-body">
+        <fieldset>
+          <legend>Dressing for</legend>
+          <div class="chips" id="jWear" role="radiogroup">
+            <button type="button" class="chip" data-wear="all" aria-pressed="true">Everyone</button>
+            <button type="button" class="chip" data-wear="women" aria-pressed="false">Womenswear</button>
+            <button type="button" class="chip" data-wear="men" aria-pressed="false">Menswear</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Budget per look</legend>
+          <div class="range"><input type="range" id="jBudget" min="50" max="600" step="10"><output id="jBudgetOut"></output></div>
+        </fieldset>
+        <fieldset>
+          <legend>Minimum sustainability marker</legend>
+          <div class="range"><input type="range" id="jEco" min="0" max="70" step="5"><output id="jEcoOut"></output></div>
+        </fieldset>
+        <fieldset>
+          <legend>Styles I gravitate to</legend>
+          <div class="chips" id="jStyles"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Brands I shop</legend>
+          <div class="checks" id="jBrands"></div>
+        </fieldset>
+        <fieldset class="sizes">
+          <legend>My sizes</legend>
+          <label>Clothing<select id="jSize"></select></label>
+          <label>Shoes (EU)<select id="jShoe"></select></label>
+          <label>Fit<select id="jFit"><option>Relaxed</option><option>Regular</option><option>Tailored</option></select></label>
+          <p class="muted small sizes-note">Saved for live size and stock checks once brand feeds are connected.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Colours to avoid</legend>
+          <div class="chips" id="jAvoid"></div>
+        </fieldset>
+      </div>
+      <footer class="sheet-foot">
+        <button class="btn btn-link" type="button" id="jReset">Reset</button>
+        <button class="btn btn-sky" value="save" id="jSave">Save my jams</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Piece detail -->
+  <dialog class="sheet piece" id="piece" aria-label="Piece details">
+    <div id="pieceBody"></div>
+  </dialog>
+
+  <!-- Lookbook -->
+  <dialog class="sheet lookbook" id="lookbook" aria-labelledby="lookbookTitle">
+    <header class="sheet-head">
+      <div>
+        <p class="eyebrow">Real people, real outfits</p>
+        <h2 id="lookbookTitle">The <em>lookbook</em></h2>
+      </div>
+      <button class="close" type="button" data-close aria-label="Close">×</button>
+    </header>
+    <div class="lb-top">
+      <form class="lb-search" id="lbSearch" role="search">
+        <input class="search" id="lbQuery" type="search" placeholder="Search a name, a trend or a style: try “Zendaya” or “barrel jeans”" aria-label="Search the lookbook">
+        <button class="btn btn-ghost" type="submit">Search</button>
+      </form>
+      <nav class="lb-tabs" id="lbTabs" role="tablist" aria-label="Lookbook sections"></nav>
+    </div>
+    <div class="lb-view" id="lbView"></div>
+    <footer class="lb-foot">Photos from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> under free licences, each credited to its author. Pins are embedded from Pinterest. looksy isn't affiliated with or endorsed by the people shown.</footer>
+  </dialog>
+
+  <!-- Greener swaps -->
+  <dialog class="sheet greener" id="greener" aria-label="More sustainable options">
+    <div id="greenerBody"></div>
+  </dialog>
+
+  <!-- Score explainer -->
+  <dialog class="sheet info" id="info" aria-label="About this score">
+    <div id="infoBody"></div>
+  </dialog>
+
+  <!-- Account -->
+  <dialog class="sheet account" id="account" aria-labelledby="accountTitle">
+    <header class="sheet-head">
+      <div>
+        <p class="eyebrow">Your looksy</p>
+        <h2 id="accountTitle">Sign <em>in</em></h2>
+      </div>
+      <button class="close" type="button" data-close aria-label="Close">×</button>
+    </header>
+    <div class="sheet-body" id="accountBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/lookbook.js"></script>
+  <script src="assets/js/firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/color.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/places.js"></script>
+  <script src="assets/js/account.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

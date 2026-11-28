@@ -1,0 +1,1 @@
+window.looksyStoreTile("6_100", [["H&M","H&M",6.12513,100.3664,"Aman Central","Lot PT 6480, Lebuhraya Darul Aman, Unit G -23 & 1-25","Kedah","Mo-Su 10:00-22:00"],["H&M","H&M",6.99159,100.48294,"Central Festival HatYai","1st Floor, 1518, 1518/1-2 Unit 111/1, Karnchanawanich Rd","Hat Yai","Mo-Su 10:00-21:00"]]);

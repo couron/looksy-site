@@ -1,0 +1,1 @@
+window.looksyStoreTile("-30_30", [["H&M","H&M",-29.84906,30.93574,"The Pavilion","Jack Martens Drive, Westville","Durban","Mo-Su 09:00-19:00"],["H&M","H&M",-29.726,31.06583,"Gateway Theatre of Shopping","11 Twilight Dr, Umhlanga, Durban","Durban","Mo-Th 09:00-19:00; Fr-Sa 09:00-20:00; Su 09:00-18:00"]]);

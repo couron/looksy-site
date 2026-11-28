@@ -1,0 +1,1 @@
+window.looksyStoreTile("26_42", [["Stradivarius","Stradivarius",26.36676,43.96213,"Al Nakheel Plaza","King Abdullah Street","Buraydah","Mo-Th 09:30-23:30; Fr 09:30-24:00; Sa 14:00-24:00; Su 09:30-23:30"],["Bershka","Bershka",26.36676,43.96213,"Al Nakheel Plaza","King Abdullah Street","Buraydah","Mo-Fr 09:30-23:30; Sa 14:00-23:30; Su 09:30-23:30"]]);

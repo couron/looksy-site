@@ -1,0 +1,1 @@
+window.looksyStoreTile("42_-118", [["H&M","H&M",43.60747,-116.27853,"Boise Town Square","350 North Milwaukee","Boise","Mo-Sa 10:00-20:00; Su 11:00-19:00"],["H&M","H&M",43.62083,-116.35129,"Village at Meridian","3600 E Fairview Ave","Boise","Mo-Sa 10:00-21:00; Su 11:00-18:00"]]);

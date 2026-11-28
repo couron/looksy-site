@@ -1,0 +1,1 @@
+window.looksyStoreTile("40_122", [["H&M","H&M",41.80307,123.47035,"Joy City_Shenyang","Unit B128-B133&C126&C230, No.10 Xiaodong Road","Shenyang","Mo-Su 10:00-21:30"],["H&M","H&M",41.80754,123.37502,"Star Mall","No.6, Middle Bei Er Rd","Shenyang","Mo-Su 10:00-21:30"],["H&M","H&M",41.11057,122.98713,"Tesco Lifespace","No.48, South Jianguo Rd","Anshan","Mo-Su 09:30-21:30"]]);

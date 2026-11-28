@@ -1,0 +1,1 @@
+window.looksyStoreTile("22_84", [["H&M","H&M",23.37916,85.31397,"Mall of Ranchi","Upper Ground and First Floor, MS PLOT 171, 172, 173, 174, Holding 142, 143 Ward No 2 and 30, Mall of Ranchi Ratu Road","Ranchi","Mo-Su 11:00-21:30"]]);

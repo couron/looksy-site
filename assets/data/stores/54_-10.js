@@ -1,0 +1,1 @@
+window.looksyStoreTile("54_-10", [["Primark","Penneys",54.27157,-8.47607,"","15 - 16 O'Connell Street","Sligo","Mo-We 09:00-18:30; Th-Fr 09:00-21:00; Sa 09:00-18:30; Su 11:00-18:00"],["Primark","Penneys",54.11456,-9.15465,"","Pearse Street","Ballina","Mo-We 09:00-18:00; Th-Fr 09:00-21:00; Sa 09:00-18:30; Su 11:00-18:00"]]);

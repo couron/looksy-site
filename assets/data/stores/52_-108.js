@@ -1,0 +1,1 @@
+window.looksyStoreTile("52_-108", [["H&M","H&M",52.12777,-106.66794,"Midtown Plaza","201 1 Ave S, Saskatoon","Saskatoon","Mo-Tu 10:00-19:00; We-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-18:00"],["Jack & Jones","Saskatoon - Midtown Plaza",52.12752,-106.66762,"Midtown Plaza","201 1 Ave S","Saskatoon",""]]);

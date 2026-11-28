@@ -1,0 +1,1 @@
+window.looksyStoreTile("36_112", [["H&M","H&M",37.80904,112.53446,"Taiyuan MixC","Mix C Shopping Mall, No. 5 ChangXing Road, Wanbolin Distric","Taiyuan","Mo-Su 10:00-22:00"],["H&M","H&M",37.88251,112.56129,"Taiyuan Wanda","No. 169 jiefang Rd.","Taiyuan","Mo-Su 10:00-22:00"]]);

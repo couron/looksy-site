@@ -1,0 +1,1 @@
+window.looksyStoreTile("-30_26", [["H&M","H&M",-29.1146,26.21072,"Loch Logan Waterfront","Cnr henry Street and First Avenue, Westdene","Bloemfontein","Mo-Fr 09:00-18:00; Sa 08:30-17:00; Su 09:00-15:00"]]);

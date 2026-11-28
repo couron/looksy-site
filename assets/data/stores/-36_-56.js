@@ -1,0 +1,1 @@
+window.looksyStoreTile("-36_-56", [["H&M","H&M",-34.94032,-54.93382,"Punta Shopping","P.7 - Playa Mansa, Av. Franklin Delano Roosevelt","Punta del Este","Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00"]]);

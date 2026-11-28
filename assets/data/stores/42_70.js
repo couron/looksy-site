@@ -1,0 +1,1 @@
+window.looksyStoreTile("42_70", [["H&M","H&M",42.89996,71.3893,"Mart Taraz","Mart Taraz, Tole bi street 27","Taraz","Mo-Su 10:00-22:00"],["Sinsay","Sinsay",42.90029,71.39006,"Sinsay ТРЦ МАРТ","Төле Би көшесі 27","Тараз","Mo-Sa 09:00-22:00; Su 10:00-22:00"]]);

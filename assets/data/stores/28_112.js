@@ -1,0 +1,1 @@
+window.looksyStoreTile("28_112", [["H&M","H&M",28.20355,112.98602,"Changsha IFS","No. 188 Jiefang West Road","Changsha","Mo-Su 10:00-22:00"],["H&M","H&M",28.18945,112.97507,"ID Mall","1F&2F, No.216 Pozi Street","Changsha","Mo-Su 10:00-22:00"],["H&M","H&M",28.11063,113.01351,"Taskin Plaza","No.868 Yingxin Road","Changsha","Mo-Su 10:00-22:00"]]);

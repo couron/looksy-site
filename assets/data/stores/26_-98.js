@@ -1,0 +1,1 @@
+window.looksyStoreTile("26_-98", [["H&M","H&M",27.71163,-97.37323,"La Palmera","5488 S. Padre Island Drive, Space 7000","Corpus Christi","Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 11:00-18:00"],["H&M","H&M",26.16294,-97.89001,"Rio Grande Valley Premium Outlets","500 E. US Express Way 83","Mercedes","Mo-Th 11:00-20:00; Fr-Sa 10:00-21:00; Su 11:00-19:00"]]);

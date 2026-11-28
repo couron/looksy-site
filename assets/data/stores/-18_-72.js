@@ -1,0 +1,1 @@
+window.looksyStoreTile("-18_-72", [["H&M","H&M",-16.38956,-71.54982,"Real Plaza Arequipa","Av. Ejercito 1009, Cayma, Arequipa","Arequipa","Mo-Su 10:00-22:00"],["H&M","H&M",-16.41712,-71.51393,"Mall Aventura Porongoche","Av. Porongoche 500, Paucarpata","Arequipa","Mo-Su 10:00-22:00"]]);

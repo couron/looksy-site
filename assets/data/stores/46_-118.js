@@ -1,0 +1,1 @@
+window.looksyStoreTile("46_-118", [["H&M","H&M",47.67393,-117.20824,"Spokane Valley Mall","14700 East Indiana Ave","Spokane","Mo 10:00-21:00; We-Sa 10:00-21:00; Su 11:00-19:00"],["H&M","H&M",47.70301,-117.40937,"North Town Mall","4750 North Division Street, Unit 2202","Spokane","Mo-Fr 11:00-19:00; Sa 11:00-20:00; Su 11:00-18:00"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("-30_-72", [["H&M","H&M",-29.91215,-71.258,"Mall La Serena","Alberto Solari 1400, L1, La Serena, Coquimbo, Alberto Solari 1400, L1, La Serena, Coquimbo","La Serena","Mo-Su 10:00-20:30"],["H&M","H&M",-29.95783,-71.33791,"Mall Vivo Coquimbo","Baquedano 86, Coquimbo, Chile, Region de Coquimbo, Chile.","Coquimbo","Mo-Su 10:00-20:00"]]);

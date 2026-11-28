@@ -1,0 +1,1 @@
+window.looksyStoreTile("20_80", [["H&M","H&M",21.27197,81.68673,"Ambuja City Center","Main Vidhan Sabha Road, Village Mowa, Raipur, Chhattisgarh","Raipur","Mo-Su 11:00-22:00"],["H&M","H&M",21.23821,81.71452,"Zora Mall","Opposite Agriculture College, NH6 Jora","Raipur","Mo-Su 11:00-22:00"]]);

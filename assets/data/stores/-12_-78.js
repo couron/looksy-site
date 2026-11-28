@@ -1,0 +1,1 @@
+window.looksyStoreTile("-12_-78", [["Zara","Zara",-11.98042,-77.08619,"Begonias","Begonias, 572","Lima","Mo-Su 10:00-22:00"],["Zara","Zara",-11.99364,-77.06184,"Megaplaza","Alfredo Mendiola, 3698","Lima","Mo-Su 10:00-22:00"],["H&M","H&M",-11.99379,-77.06168,"Mega plaza","Av redo Mendiola 3698, Independencia","Lima","Mo-Su 10:00-22:00"]]);

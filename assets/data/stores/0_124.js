@@ -1,0 +1,1 @@
+window.looksyStoreTile("0_124", [["H&M","H&M",1.47246,124.83143,"Manado Town Square, JI. Piere Tendean","Manado Town Square, JI. Piere Tendean, Kota Manado, Sulawesi Utara","Manado","Mo-Su 10:00-22:00"]]);

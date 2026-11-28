@@ -1,0 +1,1 @@
+window.looksyStoreTile("-32_-52", [["H&M","H&M",-30.04954,-51.22877,"Praia de Belas","Av. Praia de Belas, 1181 - Praia de Belas","Porto Alegre","Mo-Sa 10:00-22:00; Su 11:00-22:00"],["H&M","H&M",-30.02406,-51.16213,"Porto Alegre Iguatemi","Av. João Wallig, 1800 - Passo d'Areia","Porto Alegre","Mo-Sa 10:00-22:00; Su 11:00-22:00"]]);

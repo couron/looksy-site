@@ -1,0 +1,1 @@
+window.looksyStoreTile("-44_172", [["H&M","H&M",-43.533,172.6351,"Cashel Street","2/168 Cashel Street, Christchurch Central City","Christchurch","Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00"],["H&M","H&M",-43.53011,172.59733,"Westfield Riccarton","129 Riccarton Road","Christchurch","Mo-We 09:00-18:00; Th-Fr 09:00-21:00; Sa 09:00-18:00; Su 10:00-18:00"]]);

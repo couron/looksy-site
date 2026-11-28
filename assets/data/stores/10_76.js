@@ -1,0 +1,1 @@
+window.looksyStoreTile("10_76", [["H&M","H&M",11.05521,76.99393,"Prozone Mall","Prozone Mall, Sivanandhapuram, Saravanampatty, saravanampatti - PO","Coimbatore","Mo-Su 11:00-21:30"],["H&M","H&M",10.01458,76.31092,"TMS Prestige Mall","2, Service Rd, Padivattom, Edappally","Kochi","Mo-Fr 10:00-21:00; Sa-Su 10:00-21:30"]]);

@@ -1,0 +1,1 @@
+window.looksyStoreTile("48_-72", [["H&M","H&M",48.40601,-71.05441,"Place du Royaume","1401 boul. Talbot, Unit 240, 1401 boul. Talbot, Unit 240","Chicoutimi","Mo-We 09:30-17:00; Th-Fr 09:30-21:00; Sa 09:30-17:00; Su 10:00-17:00"],["Jack & Jones","Chicoutimi - Place du Royaume",48.40439,-71.0553,"","1401 Boulevard Talbot","Chicoutimi",""]]);

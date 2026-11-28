@@ -1,0 +1,1 @@
+window.looksyStoreTile("24_-106", [["Pull&Bear","Pull & Bear",24.03517,-104.65188,"Paseo Durango","Avenida Felipe Pescador Col. Esperanza, 1401","Durango","Mo-Su 11:00-21:00"],["Bershka","Bershka",24.03517,-104.65188,"Paseo Durango","Avenida Felipe Pescador Col. Esperanza, 1401","Durango","Mo-Su 11:00-21:00"]]);

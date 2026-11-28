@@ -1,0 +1,1 @@
+window.looksyStoreTile("40_46", [["Sinsay","Sinsay",40.67853,46.36516,"Ganja Qalasi","Attarlar küçəsi 36","Gəncə","Mo-Su 10:00-22:00"],["New Yorker","NEW YORKER | Ganja Mall",40.67748,46.35968,"","Heydar Aliyev avenue 433","Ganja","Mo-Su 10:00-22:00"]]);

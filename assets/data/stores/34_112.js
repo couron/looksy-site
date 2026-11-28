@@ -1,0 +1,1 @@
+window.looksyStoreTile("34_112", [["H&M","H&M",34.61826,112.45439,"Mudan Road shunquan shopping center","Unit 1001-1005&Unit 2001, 2030, No.166 Mudan Avenue","Luoyang","Mo-Su 10:00-22:00"],["H&M","H&M",34.78462,113.72245,"East Nongye Road","'H&M, 1F, City On Shopping Mall, No.15 East Nongye Road","Zhengzhou","Mo-Th 10:00-22:00; Fr-Sa 10:00-22:30; Su 10:00-22:00"]]);

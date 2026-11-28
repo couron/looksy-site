@@ -1,0 +1,1 @@
+window.looksyStoreTile("-24_-44", [["H&M","H&M",-22.88614,-43.28332,"Norte Shopping","Av. Dom Hélder Câmara, 5474 - Cachambi","Rio de Janeiro","Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 13:00-22:00"],["H&M","H&M",-22.95629,-43.17661,"Shopping Rio Sul","Rua Lauro Müller, 116 - Botafogo","Rio de Janeiro","Mo-Sa 10:00-22:00; Su 12:00-21:00"]]);

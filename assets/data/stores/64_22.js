@@ -1,0 +1,1 @@
+window.looksyStoreTile("64_22", [["H&M","H&M",65.58409,22.1504,"","Storgatan 51","Luleå","Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 12:00-16:00"],["H&M","H&M",65.61805,22.04055,"Storhedsvägen 3","Storhedsvägen 3","Luleå","Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su 11:00-17:00"],["Jack & Jones","Luleå - Smedjan",65.58398,22.15298,"","Storgatan 36-38","Luleå",""]]);

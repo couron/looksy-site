@@ -1,0 +1,1 @@
+window.looksyStoreTile("26_88", [["H&M","H&M",27.33006,88.61125,"West Point Mall","West Point Mall, Old West Point School Area, MG Marg","Gangtok","Mo-Su 10:00-21:00"],["H&M","H&M",26.75231,88.43906,"Vega Circle Mall","Plot Nos.79, 79/294, 79/295 & 79/296 Vega Circle Mall, New Block Silliguri, Sevoke Road, Post Office, 2nd Mile","Siliguri","Mo-Su 10:30-21:30"]]);

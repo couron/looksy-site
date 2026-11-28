@@ -1,0 +1,1 @@
+window.looksyStoreTile("12_74", [["H&M","H&M",12.85761,74.83834,"Forum Mangalore","Pandeshwar, UGF-Anchor 03 A and UGF-21B, Fiza BY Nexus, Sri, Mangaladevi Road, Mangaluru, Dakshina Kannada","Mangalore","Mo-Su 11:00-21:30"]]);

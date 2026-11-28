@@ -1,0 +1,1 @@
+window.looksyStoreTile("42_122", [["H&M","H&M",43.62963,122.284,"Tongliao Wanda","Wanda, West of Sierra Mulun Street and Dongshun Road","Tongliao","Mo-Th 10:00-21:30; Fr-Sa 10:00-22:00; Su 10:00-21:30"]]);

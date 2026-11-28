@@ -1,0 +1,1 @@
+window.looksyStoreTile("36_100", [["H&M","H&M",36.62788,101.75771,"Textile Building","Unit1, 1F, No.46 Xiguan Street","Xining","Mo-Th 10:00-21:00; Fr-Sa 10:00-21:30; Su 10:00-21:00"],["H&M","H&M",36.64107,101.70681,"Haihu Wanda Plaza","1F, No.1 Guangchang Road","Xining","Mo-Th 10:00-21:30; Fr-Sa 10:00-22:00; Su 10:00-21:30"]]);

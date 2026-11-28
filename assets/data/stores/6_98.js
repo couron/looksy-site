@@ -1,0 +1,1 @@
+window.looksyStoreTile("6_98", [["H&M","H&M",7.89255,98.36823,"Central Festival Phuket","1st - 2nd Floor, 74-75, Moo 5, Central Festival Phuket Room, Room no. 118, 225","Phuket","Mo-Su 10:00-22:00"],["H&M","H&M",7.89182,98.36775,"HOME Central Festival Phuket","1st Floor, 74-75 Moo 5, Central Festival Phuket, Vichitsongkram Rd, Wichit","Phuket","Mo-Su 10:00-22:00"]]);

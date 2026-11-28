@@ -1,0 +1,1 @@
+window.looksyStoreTile("46_-6", [["H&M","H&M",47.97482,-4.09593,"La Galerie Géant Quimper","163, route de Benodet","Quimper","Mo-Sa 09:30-19:30"],["Jack & Jones","Quimper - Terre Au Duc",47.99604,-4.10664,"","16 Place Terre au Duc","Quimper",""],["Jack & Jones","Quimper - Cornouailles",47.97472,-4.09482,"La Galerie Géant Quimper","163 Route de bénodet","Quimper",""]]);

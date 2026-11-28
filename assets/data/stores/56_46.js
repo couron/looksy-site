@@ -1,0 +1,1 @@
+window.looksyStoreTile("56_46", [["New Yorker","NEW YORKER | Yolka",56.62796,47.9298,"","Kirova St. 6","Joshkar-Ola","Mo-Su 10:00-22:00"],["New Yorker","NEW YORKER | Kaskad",56.13578,47.24043,"","Bul'var Prezidentskiy 20","Cheboksary","Mo-Su 10:00-21:00"]]);

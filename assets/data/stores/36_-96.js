@@ -1,0 +1,1 @@
+window.looksyStoreTile("36_-96", [["H&M","H&M",37.09093,-94.47457,"Northpark Mall","101 North Rangeline Road, Building H","Joplin","Mo-Sa 10:00-20:00; Su 12:00-18:00"],["H&M","H&M",36.06334,-95.88165,"Woodland Hills Mall","7021 South Memorial Drive, Suite 225B","Tulsa, OK","Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 12:00-18:00"]]);

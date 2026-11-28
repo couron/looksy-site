@@ -1,0 +1,1 @@
+window.looksyStoreTile("60_28", [["H&M","H&M",61.0559,28.18988,"Kauppakeskus Galleria","Kauppakatu 40","Lappeenranta","Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su 12:00-16:00"],["New Yorker","NEW YORKER | Iso Kristiina",61.05714,28.19381,"","Brahenkatu 3-7","Lappeenranta","Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-16:00"]]);

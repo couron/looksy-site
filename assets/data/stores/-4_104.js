@@ -1,0 +1,1 @@
+window.looksyStoreTile("-4_104", [["H&M","H&M",-2.98457,104.75356,"Palembang Indah Mall JI. Letkol Iskandar","Palembang Indah Mall JI. Letkol Iskandar, No 18, 24 Ilir Bukit Kecil, Kota Palembang, Sumatera Selatan","Palembang","Mo-Su 10:00-22:00"]]);

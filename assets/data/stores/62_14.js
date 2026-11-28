@@ -1,0 +1,1 @@
+window.looksyStoreTile("62_14", [["H&M","H&M",63.17797,14.63683,"Östersund C","Prästgatan 32","Östersund","Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 12:00-16:00"],["Jack & Jones","Östersund - Mittpunkten",63.17577,14.63844,"","Kyrkgatan 66","Östersund",""]]);

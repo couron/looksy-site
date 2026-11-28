@@ -1,0 +1,1 @@
+window.looksyStoreTile("22_74", [["H&M","H&M",22.7212,75.8785,"Treasure Island 2","11, Tukoganj, MG Road","Indore","Mo-Su 11:00-22:00"],["H&M","H&M",22.74632,75.93537,"Phoenix Citadel","Survey No. 242/4, 243/1/1, 243/2, 244/1, 244/2, 245 and, 248/1/1 village Khajrana, Tehsil & District","Indore","Mo-Su 11:00-22:00"]]);

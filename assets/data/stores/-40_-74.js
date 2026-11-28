@@ -1,0 +1,1 @@
+window.looksyStoreTile("-40_-74", [["H&M","H&M",-38.73502,-72.61061,"Mall Center Temuco","Avenida Alemania 671, Temuco, Chile","Temuco","Mo-Th 10:00-20:30; Fr-Sa 10:00-21:00; Su 10:00-20:30"],["H&M","H&M",-39.8143,-73.24382,"Paseo Valdivia","Av. Ramón Picarte 422","Valdivia","Mo-Sa 10:00-21:00; Su 11:00-20:00"]]);
